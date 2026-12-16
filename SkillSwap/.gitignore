@@ -1,0 +1,7 @@
+node_modules/
+backend-java/target/
+backend/*.sqlite3
+backend/*.db
+__pycache__/
+.env
+!/.env
